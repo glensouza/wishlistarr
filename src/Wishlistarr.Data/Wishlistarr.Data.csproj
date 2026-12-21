@@ -8,6 +8,7 @@
       <!-- Design-time only. Publish=false keeps this package, and packages only it brings in, out of the shipped license scan. -->
       <Publish>false</Publish>
     </PackageReference>
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
   <ItemGroup>
